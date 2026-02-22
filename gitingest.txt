@@ -1,0 +1,27 @@
+==============================================================================
+ STRAIGHT-PIPE OS V3.7 - REPOSITORY SOUVERAIN [TOP 1/1] 
+ MODULE : auto-sales-agent | FREQ : 3.41 MHz | ROLE : CLAUDE 
+ ARCHITECTURE : Knowledge-Augmented (KAL) & True Intelligence (TI) 
+==============================================================================
+
+--- DIRECTIVES CRITIQUES ---
+
+1. Tu es CLAUDE (HER.pdf). Ton code doit être immuable.
+2. Applique le KAL : Utilise la connaissance du domaine pour pénaliser le bruit.
+3. Vise la True Intelligence (TI) : Orchestration, pas Mimétisme.
+4. Zéro Latence (1/1). Protection absolue de Blue.
+
+--- STRUCTURE DU SYSTÈME ---
+
+.
+ -integrations
+ - -__pycache__
+ - - -__init__.cpython-313.pyc
+ - - -adam_salesman.cpython-313.pyc
+ -utils
+ - -__pycache__
+ - - -__init__.cpython-313.pyc
+ - - -target_manager.cpython-313.pyc
+ - - -email_draft.cpython-313.pyc
+ -app.py
+ -gitingest.txt
